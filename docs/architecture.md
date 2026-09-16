@@ -12,7 +12,7 @@ Two routers in production:
 
 ```
 wrtstack/
-|--- .agentstartstack/          # git submodule -- shared AI agent guidance (generic)
+|--- .agentstack/               # git submodule -- shared AI agent guidance (generic)
 |--- setup.sh                   # One-time setup: deps, submodule init, ~/.local/bin symlink
 |--- wrtstack                   # CLI tool -- the primary entrypoint
 |--- env/

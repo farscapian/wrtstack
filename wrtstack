@@ -542,7 +542,7 @@ run_build() {
     echo -e "  Workdir: ${WORKDIR}"
     echo -e "  Jobs:    ${JOBS}"
     echo -e "  Mode:    ${mode_label}"
-    echo -e "  GIT HEAD:${AGENTSTARTSTACK_CLI_HEAD:-unknown}"
+    echo -e "  GIT HEAD:${AGENTSTACK_CLI_HEAD:-unknown}"
     if [[ -z "${CONFIG_BACKUP}" ]]; then
         echo -e "  Host:    ${HOSTNAME_VAL}"
         echo -e "  LAN IP:  ${LAN_IP_VAL}"
@@ -625,10 +625,10 @@ help_flash() { cat "${REPO_DIR}/docs/help/wrtstack-flash.txt"; }
 # Dispatch
 # ---------------------------------------------------------------------------
 
-# Shared agentstartstack preamble: per-invocation working-tree hygiene, so GIT
+# Shared agentstack preamble: per-invocation working-tree hygiene, so GIT
 # HEAD documents the exact code this run built. No-op in agent session clones.
-eval "$(AGENTSTARTSTACK_CLI_TOOL=wrtstack \
-    "${REPO_DIR}/.agentstartstack/scripts/cli-preamble.sh" "${REPO_DIR}")"
+eval "$(AGENTSTACK_CLI_TOOL=wrtstack \
+    "${REPO_DIR}/.agentstack/scripts/cli-preamble.sh" "${REPO_DIR}")"
 
 case "${1:-help}" in
     build)          cmd_build "$@" ;;

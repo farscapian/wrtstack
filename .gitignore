@@ -12,6 +12,9 @@ backups/**/*.tar
 # Claude Code local settings (machine-specific permissions)
 .claude/settings.local.json
 
+# agentstack per-machine identity (holds a local absolute path); never commit
+.agentstack.env
+
 # OS / editor noise
 .DS_Store
 Thumbs.db

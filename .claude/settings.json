@@ -8,7 +8,17 @@
         "hooks": [
           {
             "type": "command",
-            "command": "d=\"${CLAUDE_PROJECT_DIR:-$(git rev-parse --show-toplevel 2>/dev/null)}\"; for f in \"$d/.agentstartstack/scripts/claude-session-bootstrap.sh\" \"$d/scripts/claude-session-bootstrap.sh\"; do [ -x \"$f\" ] && { bash \"$f\"; break; }; done; true"
+            "command": "d=\"${CLAUDE_PROJECT_DIR:-$(git rev-parse --show-toplevel 2>/dev/null)}\"; for f in \"$d/.agentstack/scripts/claude-session-bootstrap.sh\" \"$d/scripts/claude-session-bootstrap.sh\"; do [ -x \"$f\" ] && { bash \"$f\"; break; }; done; true"
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "d=\"${CLAUDE_PROJECT_DIR:-$(git rev-parse --show-toplevel 2>/dev/null)}\"; for f in \"$d/.agentstack/scripts/claude-stop-autocommit.sh\" \"$d/scripts/claude-stop-autocommit.sh\"; do [ -x \"$f\" ] && { bash \"$f\"; break; }; done; true"
           }
         ]
       }
